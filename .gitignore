@@ -1,0 +1,10 @@
+# Never commit credentials, firmware, raw data or manuscript files here
+secrets.h
+.env*
+*.ino
+*.cpp
+*.csv
+*.xlsx
+*.pdf
+*.docx
+*.tex
